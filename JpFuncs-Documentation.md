@@ -1,4 +1,4 @@
-📘 JpFuncs Documentation – OpenOffice - LibreOffice Calc Extension
+📘 JpFuncs :  OpenOffice - LibreOffice Calc Extension
 ==================================================================
 
 JpFuncs adds matrix, text, lookup, combinatorics and expression-based calculation functions to OpenOffice - LibreOffice Calc. Functions are called from cells like standard Calc formulas.
