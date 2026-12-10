@@ -1,3 +1,5 @@
 Welcome to the JpFuncs wiki!
 
-[Demo](#Demo)
+[Demo](https://github.com/JurassicPork/JpFuncs/wiki/Demo)
+[Edit Matrix Function]
+[    Functions]
