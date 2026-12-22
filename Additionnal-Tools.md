@@ -18,5 +18,5 @@ charDelay | Specifies the delay, in seconds, between each character.
 <h3><span>How to use</span></h3><p><span>Once the three named ranges have been configured, simply click </span><strong><span>Simulate Data Entry</span></strong><span> in the </span><strong><span>Tools</span></strong><span> toolbar.</span></p><p><span>The data will be progressively entered into the cells corresponding to the specified rows and columns.</span></p><p><span>Numeric values are automatically converted to numbers, while date-like values are converted to Calc dates.</span></p><p><span>Automatic calculation is temporarily disabled during the simulation and restored once the operation is complete.</span></p><p><strong><span>Note:</span></strong></p><ul><li><p><span>Existing data in destination cells may be overwritten.</span></p></li><li><p><span>Empty values in the source range are ignored, leaving the corresponding destination cells unchanged.</span></p></li></ul><div><hr></div><p><span>These two tools complement the extension's array formula functions by providing array formula maintenance and simulated data entry capabilities.</span></p><!--EndFragment-->
 </body>
 </html>
-***
+
 ![Demo](images/AdditionnalToolsDemo.gif)
