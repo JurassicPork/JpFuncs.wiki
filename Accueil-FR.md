@@ -2,6 +2,6 @@
 
 - [Documentation de JpFuncs](JpFuncs-Documentation-FR)
 - [Outils complémentaires](Outils-Complementaires-FR)
-- [JpFuncs Demo](JpFuncs-Demo)
-- [Additionnal Tools Demo](Additionnal-Tools-Demo)
+- [Démo des fonctions De JpFuncs](JpFuncs-Demo)
+- [Démo des outils complémentaires](Additionnal-Tools-Demo)
 - [Saisie des formules matricielles](Saisie-Formule-Matricielle-FR)
