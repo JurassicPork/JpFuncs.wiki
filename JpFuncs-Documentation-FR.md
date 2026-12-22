@@ -2634,4 +2634,4 @@ Retourne TRUE quand isProvided est faux, et FALSE quand c'est vrai. Le code n'in
 
     Renvoie TRUE, car isProvided vaut FALSE.
 
-Fin de la documentation — fonctions décrites selon le code source fourni.
+Fin de la documentation

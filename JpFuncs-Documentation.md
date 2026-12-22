@@ -335,7 +335,7 @@ In row mode (byColumn=FALSE), compares whole rows and keeps their first occurren
 
 ### Behavior / result
 
-    Retourne une seule occurrence de chaque ligne distincte.
+    Returns a single occurrence of each distinct row.
 
 ## JPTEXTSPLIT
 -------------------
@@ -390,7 +390,7 @@ Joins values from an array in row-major order, inserting the delimiter between v
 
 ### Behavior / result
 
-    Valeurs de la plage réunies avec « - ».
+    Range values joined with "-".
 
 ## JPPERMUTE
 -----------------
@@ -418,7 +418,7 @@ Flattens the source array and excludes empty-string or None cells, then generate
 
 ### Behavior / result
 
-    Produit les combinaisons de 2 éléments parmi les valeurs non vides.
+    Produces combinations of 2 items from the non-empty values.
 
 ## JPREGEXTEST
 -------------------
@@ -445,7 +445,7 @@ Returns TRUE if the regular expression finds at least one match in the text. Ret
 
 ### Behavior / result
 
-    TRUE si A1 commence par deux lettres majuscules suivies d'un ou plusieurs chiffres.
+    TRUE if A1 starts with two uppercase letters followed by one or more digits.
 
 ## JPREGEXEXTRACT
 ----------------------
@@ -475,7 +475,7 @@ Extracts regular-expression matches. returnMode=0 returns the requested capture 
 
 ### Behavior / result
 
-    Extrait le deuxième groupe capturant de la première correspondance.
+    Extracts the second capture group of the first match.
 
 ## JPREGEXREPLACE
 ----------------------
@@ -504,7 +504,7 @@ Replaces regular-expression matches. maxReplacements=0 replaces all occurrences;
 
 ### Behavior / result
 
-    Remplace chaque séquence de chiffres par #.
+    Replaces each digit sequence with #.
 
 ## JPREGEXSPLIT
 --------------------
@@ -533,7 +533,7 @@ Splits text using a regular expression and returns the pieces in a single row. m
 
 ### Behavior / result
 
-    Découpe A1 sur une ou plusieurs virgules ou points-virgules.
+    Splits A1 on one or more commas or semicolons.
 
 ## JPREGEXFIND
 --------------------
@@ -561,7 +561,7 @@ Returns the 1-based position of the start of the requested occurrence. Returns 0
 
 ### Behavior / result
 
-    Renvoie la position du premier chiffre (ou 0).
+    Returns the position of the first digit (or 0).
 
 ## JPTRANSPOSE
 --------------------
@@ -586,7 +586,7 @@ Swaps rows and columns. Rows of unequal length are padded with empty strings bef
 
 ### Behavior / result
 
-    La première colonne devient la première ligne, etc.
+    The first column becomes the first row, etc.
 
 ## JPFILTER
 -----------------
@@ -613,7 +613,7 @@ Filters array rows. For each row, only the first element of the corresponding in
 
 ### Behavior / result
 
-    Conserve les lignes dont la cellule correspondante de la colonne D est évaluée comme vraie.
+    Keeps rows whose corresponding cell in column D evaluates to true.
 
 ## JPSORT
 ---------------
@@ -641,7 +641,7 @@ Sorts rows by the selected column, or columns by the selected row when byCol=TRU
 
 ### Behavior / result
 
-    Trie les lignes selon la deuxième colonne, par ordre croissant.
+    Sorts rows by the second column in ascending order.
 
 ## JPSORTBY
 -----------------
@@ -668,7 +668,7 @@ Sorts rows in array using external keys. The first column of byArray supplies on
 
 ### Behavior / result
 
-    Trie A2:C6 selon les clés de D2:D6.
+    Sorts A2:C6 using the keys from D2:D6.
 
 ## JPVSTACK
 -----------------
@@ -693,7 +693,7 @@ Stacks the supplied arrays vertically. Rows are padded with empty strings so tha
 
 ### Behavior / result
 
-    Place la deuxième matrice sous la première.
+    Places the second array below the first.
 
 ## JPHSTACK
 -----------------
@@ -718,7 +718,7 @@ Stacks arrays horizontally. If an array has fewer rows than the tallest one, emp
 
 ### Behavior / result
 
-    Place la deuxième matrice à droite de la première.
+    Places the second array to the right of the first.
 
 ## JPEXPAND
 -----------------
@@ -746,7 +746,7 @@ Expands the array to at least the requested number of rows and columns. Existing
 
 ### Behavior / result
 
-    Garantit au moins 4 lignes et 3 colonnes, en remplissant les nouvelles cellules avec 0.
+    Guarantees at least 4 rows and 3 columns, filling new cells with 0.
 
 ## JPTAKE
 ---------------
@@ -773,7 +773,7 @@ Takes rows and columns. A positive value keeps the first rows/columns; a negativ
 
 ### Behavior / result
 
-    Conserve les trois premières lignes et les deux dernières colonnes.
+    Keeps the first three rows and the last two columns.
 
 ## JPDROP
 ---------------
@@ -800,7 +800,7 @@ Drops rows and columns. A positive value removes from the beginning; a negative 
 
 ### Behavior / result
 
-    Supprime les deux premières lignes et la première colonne.
+    Removes the first two rows and the first column.
 
 ## JPCOLS
 ---------------
@@ -826,7 +826,7 @@ Selects columns by their supplied numbers. Numbering starts at 1. Indexes may be
 
 ### Behavior / result
 
-    Renvoie les colonnes 1, 3 et 4 dans cet ordre.
+    Returns columns 1, 3 and 4 in that order.
 
 ## JPROWS
 ---------------
@@ -852,7 +852,7 @@ Selects rows in the order of the supplied row numbers. Numbering starts at 1. Ou
 
 ### Behavior / result
 
-    Renvoie les lignes 3, 1 puis 5.
+    Returns rows 3, 1, then 5.
 
 ## JPTOCOL
 ----------------
@@ -879,7 +879,7 @@ Converts an array into a single column. By default, scans row by row. scanByColu
 
 ### Behavior / result
 
-    Renvoie les valeurs non vides dans une colonne, ligne par ligne.
+    Returns non-empty values in a single column, row by row.
 
 ## JPTOROW
 ----------------
@@ -906,7 +906,7 @@ Converts an array into a single row. Scanning is row by row by default, or colum
 
 ### Behavior / result
 
-    Renvoie toutes les valeurs sur une ligne, en lisant chaque colonne successivement.
+    Returns all values on a single row, reading each column in turn.
 
 ## JPWRAPROWS
 -------------------
@@ -933,7 +933,7 @@ Flattens the array row by row and wraps the values into rows of wrapCount elemen
 
 ### Behavior / result
 
-    Répartit les sept valeurs en lignes de trois éléments ; la dernière est complétée par « - ».
+    Wraps the seven values into rows of three items; the last row is padded with "-".
 
 ## JPWRAPCOLS
 -------------------
@@ -960,7 +960,7 @@ Flattens the array row by row and wraps the values into columns of wrapCount ele
 
 ### Behavior / result
 
-    Répartit les valeurs en colonnes de trois éléments.
+    Wraps the values into columns of three items.
 
 ## JPFLATTEN
 ------------------
@@ -986,7 +986,7 @@ Flattens the array into a single column. byCol=FALSE scans row by row; byCol=TRU
 
 ### Behavior / result
 
-    Renvoie toutes les cellules dans une colonne, colonne par colonne.
+    Returns all cells in a single column, column by column.
 
 ## JPXLOOKUP
 ------------------
@@ -1016,7 +1016,7 @@ Looks up lookupValue in the flattened lookupArray and returns the same-index row
 
 ### Behavior / result
 
-    Recherche « Paul » dans A2:A10 et renvoie la ligne correspondante de B2:D10.
+    Looks up "Paul" in A2:A10 and returns the corresponding row from B2:D10.
 
 ## JPXMATCH
 -----------------
@@ -1044,7 +1044,7 @@ Returns the 1-based position of the lookup value in the flattened array. Returns
 
 ### Behavior / result
 
-    Renvoie la position de « Paul » dans la plage aplatie, ou 0.
+   Returns the position of "Paul" in the flattened range, or 0.
 
 ## JPCHOOSE
 -----------------
@@ -1070,7 +1070,7 @@ Selects a value from the values sequence. The index starts at 1. If the index is
 
 ### Behavior / result
 
-    Renvoie le deuxième élément de la séquence fournie.
+    Returns the second item of the supplied sequence.
 
 ## JPTEXTBEFORE
 ---------------------
@@ -1100,7 +1100,7 @@ Returns the part of the text before the requested delimiter occurrence. Positive
 
 ### Behavior / result
 
-    Renvoie « alpha-beta ».
+    Returns "alpha-beta".
 
 ## JPTEXTAFTER
 --------------------
@@ -1130,7 +1130,7 @@ Returns the part of the text after the requested delimiter occurrence. Positive 
 
 ### Behavior / result
 
-    Renvoie « gamma ».
+    Returns "gamma".
 
 ## JPCONCAT
 -----------------
@@ -1155,7 +1155,7 @@ Concatenates all array values in row-major order without inserting a delimiter. 
 
 ### Behavior / result
 
-    Renvoie une seule chaîne contenant les valeurs successives.
+    Returns a single string containing the successive values.
 
 ## JPARRAYTOTEXT
 ----------------------
@@ -1181,7 +1181,7 @@ Converts an array to text. format=0 produces a simplified representation: column
 
 ### Behavior / result
 
-    Produit une chaîne de type {"A","B";"C","D"}.
+    Produces a string such as {"A","B";"C","D"}.
 
 ## JPMAP
 --------------
@@ -1207,7 +1207,7 @@ Evaluates an expression for each array element and preserves the array shape. Th
 
 ### Behavior / result
 
-    Multiplie chaque cellule par 2.
+    Multiplies each cell by 2.
 
 🧩 35. `JPREDUCE`
 -----------------
@@ -1234,7 +1234,7 @@ Scans array values row by row and updates an accumulator. Available variables ar
 
 ### Behavior / result
 
-    Calcule la somme des valeurs de A1:A5.
+    Computes the sum of the values in A1:A5.
 
 🧩 36. `JPSCAN`
 ---------------
@@ -1261,8 +1261,8 @@ Performs the same accumulation as JPREDUCE, but returns every intermediate value
 
 ### Behavior / result
 
-    Renvoie les sommes cumulées après chaque élément.
-
+    Returns the running totals after each element.
+	
 ## JPMAKEARRAY
 --------------------
 
@@ -1288,7 +1288,7 @@ Builds an array by evaluating an expression for each row/column coordinate pair.
 
 ### Behavior / result
 
-    Produit une matrice 3×4 contenant le produit du numéro de ligne par le numéro de colonne.
+    Produces a 3×4 matrix containing the product of the row number and the column number.
 
 🧩 38. `JPISOMITTED`
 --------------------
@@ -1314,6 +1314,6 @@ Returns TRUE when isProvided is false, and FALSE when it is true. The code does 
 
 ### Behavior / result
 
-    Renvoie TRUE, car isProvided vaut FALSE.
+    Returns TRUE because isProvided is FALSE.
 
-End of documentation — functions described according to the supplied source code.
+End of documentation
