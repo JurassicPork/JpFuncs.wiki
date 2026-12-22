@@ -19,4 +19,6 @@ charDelay | Specifies the delay, in seconds, between each character.
 </body>
 </html>
 
+**Demo:
+
 ![Demo](images/AdditionnalToolsDemo.gif)
