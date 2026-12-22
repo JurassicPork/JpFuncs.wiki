@@ -1,6 +1,6 @@
 # Outils complémentaires
 
-L'extension propose deux outils supplémentaires, accessibles depuis la barre d'outils **Outils** de LibreOffice Calc.
+L'extension propose trois outils supplémentaires, accessibles depuis la barre d'outils **Outils** de LibreOffice Calc.
 
 ![Barre d'outils Outils](images/ToolbarTools.png)
 
@@ -75,4 +75,4 @@ Le calcul automatique est temporairement désactivé pendant la simulation, puis
 
 ---
 
-Ces deux outils complètent les fonctions matricielles de l'extension en proposant des fonctions de maintenance des formules matricielles et de simulation de saisie de données.
+Ces trois outils complètent les fonctions matricielles de l'extension en proposant des fonctions de maintenance des formules matricielles et de simulation de saisie de données.
