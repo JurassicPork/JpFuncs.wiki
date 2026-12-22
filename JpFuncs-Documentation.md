@@ -3,7 +3,7 @@
 
 JpFuncs adds matrix, text, lookup, combinatorics and expression-based calculation functions to OpenOffice - LibreOffice Calc. Functions are called from cells like standard Calc formulas.
 
-Function names and argument order follow the UNO methods and FUNCTION\_PARAMETERS tables. Parameters are not assumed to be optional: the Python file exposes fixed-arity signatures.
+Parameters are not assumed to be optional: the Python file exposes fixed-parity signatures.
 
 * * *
 
@@ -89,31 +89,31 @@ Flattens the source array and excludes empty-string or None cells, then generate
 
 [`JPREGEXTEST`](#JPREGEXTEST)
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 Returns TRUE if the regular expression finds at least one match in the text. Returns FALSE for an invalid regular expression or an error.
 
 [`JPREGEXEXTRACT`](#JPREGEXEXTRACT)
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 Extracts regular-expression matches. returnMode=0 returns the requested capture group for the specified occurrence; 1 and 2 return all matches as a one-column array. captureGroup=0 selects the full match. Returns a blank cell when there is no match or an error.
 
 [`JPREGEXREPLACE`](#JPREGEXREPLACE)
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 Replaces regular-expression matches. maxReplacements=0 replaces all occurrences; a positive value limits the number of replacements. Returns an empty string on error.
 
 [`JPREGEXSPLIT`](#JPREGEXSPLIT)
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 Splits text using a regular expression and returns the pieces in a single row. maxSplits=0 means no limit. ignoreEmpty=TRUE removes empty or whitespace-only pieces. Returns a blank cell on error.
 
 [`JPREGEXFIND`](#JPREGEXFIND)
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 Returns the 1-based position of the start of the requested occurrence. Returns 0 if no match is found or if an error occurs.
 
@@ -423,7 +423,7 @@ Flattens the source array and excludes empty-string or None cells, then generate
 ## JPREGEXTEST
 -------------------
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 ### Syntax
 
@@ -450,7 +450,7 @@ Returns TRUE if the regular expression finds at least one match in the text. Ret
 ## JPREGEXEXTRACT
 ----------------------
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 ### Syntax
 
@@ -480,7 +480,7 @@ Extracts regular-expression matches. returnMode=0 returns the requested capture 
 ## JPREGEXREPLACE
 ----------------------
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 ### Syntax
 
@@ -509,7 +509,7 @@ Replaces regular-expression matches. maxReplacements=0 replaces all occurrences;
 ## JPREGEXSPLIT
 --------------------
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 ### Syntax
 
@@ -538,7 +538,7 @@ Splits text using a regular expression and returns the pieces in a single row. m
 ## JPREGEXFIND
 --------------------
 
-Text · Expressions régulières
+Text · Regular Expressions
 
 ### Syntax
 
