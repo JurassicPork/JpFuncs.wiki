@@ -21,7 +21,7 @@ All array formulas in the active sheet will be automatically recreated.
 
 **Note :** It is recommended to save the document before using this tool.
 
-## 2. Convertir les cellules sélectionnées en formules matricielles
+## 2. Convert the selected cells with Formulas to Array Formulas
 
 ![Icône Simuler](images/Convert.png)
 
